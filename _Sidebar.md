@@ -1,1 +1,1 @@
-5555
+ยินดีต้อนรับ ของสู่ wiki ของ OPtifine Auto Updater น่ะครับ
