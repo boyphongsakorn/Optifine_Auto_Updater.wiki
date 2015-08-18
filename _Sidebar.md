@@ -1,1 +1,1 @@
-ยินดีต้อนรับ ของสู่ wiki ของ OPtifine Auto Updater น่ะครับ
+ยินดีต้อนรับ ของสู่ wiki ของ Optifine Auto Updater น่ะครับ
