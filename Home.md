@@ -1,4 +1,4 @@
 # Welcome to the Optifine Auto Updater wiki!
 ยินดีต้อนรับเข้าสู่ หน้า วิกิ ของ Optifine Auto Updater ครับ
 
-วิธีการลง การแก้ไข จาก Thor Patcher จะลงใน wiki เร็วๆ นี้ครับ
+วิธีการลง การตั้งค่า Config ของ Thor Patcher และ สคลิป ของ NSIS [อยู่ที่นี้ครับ](https://github.com/boyphongsakorn/Optifine_Auto_Updater/tree/Thor-Patcher)
